@@ -35,7 +35,7 @@
       },
       "autores": [
         "Natalia Jiménez",
-        "Montserrat Rios"
+        "Montserrat Ríos"
       ],
       "semestre": {
         "es": "4°",
@@ -95,12 +95,16 @@
         "es": "Lámpara de escritorio",
         "en": "Desk lamp"
       },
-      "autores": [],
+      "autores": [
+        "María Fernanda Chaidez",
+        "Natalia Jiménez",
+        "Montserrat Ríos"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "5°",
+        "en": "5th"
       },
-      "profesor": "",
+      "profesor": "Jessica Solis, Nayra Mendoza y Claudia López",
       "descripcion": {
         "es": "",
         "en": ""
@@ -111,14 +115,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Lámpara de escritorio inspirada en la corriente artística del fauvismo; pertenece a una familia de lámparas.",
+        "en": "Desk lamp inspired by the Fauvism art movement; it belongs to a family of lamps."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/lampara-de-escritorio-a5a63477cc6240cb95ec3cfe15c06f56"
     },
@@ -129,12 +133,16 @@
         "es": "Lámpara de piso",
         "en": "Floor lamp"
       },
-      "autores": [],
+      "autores": [
+        "María Fernanda Chaidez",
+        "Natalia Jiménez",
+        "Montserrat Ríos"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "5°",
+        "en": "5th"
       },
-      "profesor": "",
+      "profesor": "Jessica Solis, Nayra Mendoza y Claudia López",
       "descripcion": {
         "es": "",
         "en": ""
@@ -145,14 +153,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Lámpara de piso inspirada en la corriente artística del fauvismo; pertenece a una familia de lámparas.",
+        "en": "Floor lamp inspired by the Fauvism art movement; it belongs to a family of lamps."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/lampara-piso-piezas-824e8f1ffebf437e8a394aeaaa1f3e9d"
     },
@@ -163,12 +171,16 @@
         "es": "Lámpara de techo",
         "en": "Ceiling lamp"
       },
-      "autores": [],
+      "autores": [
+        "María Fernanda Chaidez",
+        "Natalia Jiménez",
+        "Montserrat Ríos"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "5°",
+        "en": "5th"
       },
-      "profesor": "",
+      "profesor": "Jessica Solis, Nayra Mendoza y Claudia López",
       "descripcion": {
         "es": "",
         "en": ""
@@ -179,14 +191,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Lámpara de techo inspirada en la corriente artística del fauvismo; pertenece a una familia de lámparas.",
+        "en": "Ceiling lamp inspired by the Fauvism art movement; it belongs to a family of lamps."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/lampara-de-techo-eac78e598ea14640935bc27195dc0630"
     },
@@ -197,12 +209,14 @@
         "es": "Desarmador",
         "en": "Screwdriver"
       },
-      "autores": [],
+      "autores": [
+        "Natalia Jiménez"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "3°",
+        "en": "3rd"
       },
-      "profesor": "",
+      "profesor": "Luis Amaya",
       "descripcion": {
         "es": "",
         "en": ""
@@ -213,14 +227,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Herramienta manual formada por un mango y una barra metálica con punta que sirve para apretar o aflojar tornillos.",
+        "en": "A hand tool made of a handle and a metal shaft with a tip, used to tighten or loosen screws."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/desarmador-60413cbd6cbd423b845b063e0d9da34b"
     },
@@ -231,12 +245,14 @@
         "es": "Librero",
         "en": "Bookshelf"
       },
-      "autores": [],
+      "autores": [
+        "Montserrat Ríos"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "5°",
+        "en": "5th"
       },
-      "profesor": "",
+      "profesor": "Jessica Solis, Nayra Mendoza y Claudia López",
       "descripcion": {
         "es": "",
         "en": ""
@@ -247,14 +263,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Mueble modular conformado por tres módulos idénticos que pueden reconfigurarse de acuerdo con las necesidades y preferencias del usuario.",
+        "en": "A modular piece of furniture made of three identical modules that can be reconfigured to suit the user’s needs and preferences."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/librero-escala-11-591ab3ce50c74c8db9565668b1d3c0e4"
     },
@@ -265,12 +281,15 @@
         "es": "Xiímbal",
         "en": "Xiímbal"
       },
-      "autores": [],
+      "autores": [
+        "Natalia Jiménez",
+        "María José Ramirez"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "4°",
+        "en": "4th"
       },
-      "profesor": "",
+      "profesor": "Martha Nuñez y Alejandro Hernandez",
       "descripcion": {
         "es": "",
         "en": ""
@@ -281,14 +300,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Bastón ergonómico diseñado para brindar mayor estabilidad y seguridad a las personas mayores al desplazarse sobre superficies irregulares, con bases de goma reciclada que favorecen el agarre y la adherencia al suelo y promueven la sostenibilidad.",
+        "en": "An ergonomic cane designed to give older adults greater stability and safety when moving over uneven surfaces, with recycled-rubber bases that improve grip and traction and promote sustainability."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/baston-con-base-2-42a17385e63c4fa59c6d37ea3fb55a93"
     },
@@ -299,12 +318,14 @@
         "es": "Plumón",
         "en": "Marker"
       },
-      "autores": [],
+      "autores": [
+        "Montserrat Ríos"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "3°",
+        "en": "3rd"
       },
-      "profesor": "",
+      "profesor": "Devin y Mario",
       "descripcion": {
         "es": "",
         "en": ""
@@ -315,14 +336,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Plumón diseñado para chefs, con la finalidad de facilitar el agarre y permitir una limpieza rápida y sencilla, adaptándose a las necesidades del entorno culinario.",
+        "en": "A marker designed for chefs, made to be easy to grip and quick and simple to clean, adapted to the needs of the culinary environment."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/plumon-cambios-91efec231a254298b8400cd17012e53b"
     },
@@ -337,10 +358,10 @@
         "Natalia Jiménez"
       ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "3°",
+        "en": "3rd"
       },
-      "profesor": "",
+      "profesor": "Luis Amaya",
       "descripcion": {
         "es": "",
         "en": ""
@@ -351,14 +372,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Dispositivo que convierte señales eléctricas en ondas de sonido audibles, usado para reproducir música.",
+        "en": "A device that converts electrical signals into audible sound waves, used to play music."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/bocina-jbl-natalia-jimenez-11694b06a3c9466ca021d3089dc93e37"
     },
@@ -369,12 +390,15 @@
         "es": "Mizu",
         "en": "Mizu"
       },
-      "autores": [],
+      "autores": [
+        "María Fernanda Chaidez",
+        "Montserrat Ríos"
+      ],
       "semestre": {
-        "es": "",
-        "en": ""
+        "es": "4°",
+        "en": "4th"
       },
-      "profesor": "",
+      "profesor": "Martha Nuñez y Alejandro Hernandez",
       "descripcion": {
         "es": "",
         "en": ""
@@ -385,14 +409,14 @@
       },
       "materiales": [],
       "queEs": {
-        "es": "",
-        "en": ""
+        "es": "Dispositivo diseñado para detectar la contaminación del agua mediante sensores, con la finalidad de facilitar el monitoreo de su calidad e identificar posibles riesgos asociados a su uso.",
+        "en": "A device designed to detect water contamination using sensors, to make monitoring water quality easier and identify possible risks associated with its use."
       },
       "comoSeHizo": {
         "es": "",
         "en": ""
       },
-      "videoFunciona": "",
+      "videoFunciona": "funcionamiento.mp4",
       "media": [],
       "sketchfab": "https://sketchfab.com/3d-models/mizu-74a4511b765848ffaa1585eda3624b19"
     }

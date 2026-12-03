@@ -58,7 +58,7 @@ export function Detalle() {
               <div className="chips">{p.autores.map((a) => <span className="chip" key={a}>{a}</span>)}</div>
             </Field>
             <Field title={t.semester} empty={!txt(p.semestre, lang)}><p>{txt(p.semestre, lang)}</p></Field>
-            <Field title={t.professor} empty={!(p.profesor ?? '').trim()}><p>{p.profesor}</p></Field>
+            <Field title={/,| y /.test(p.profesor ?? '') ? t.professors : t.professor} empty={!(p.profesor ?? '').trim()}><p>{p.profesor}</p></Field>
             <Field title={t.tabs.queEs} empty={!tabText}><p>{tabText}</p></Field>
             <Field title={t.description} empty={!txt(p.descripcion, lang)}><p>{txt(p.descripcion, lang)}</p></Field>
             <Field title={t.purpose} empty={!txt(p.proposito, lang)}><p>{txt(p.proposito, lang)}</p></Field>
