@@ -2,7 +2,7 @@ import { LocalVoteRepository } from './LocalVoteRepository'
 import { SupabaseVoteRepository } from './SupabaseVoteRepository'
 import type { VoteRepository } from './VoteRepository'
 import type { Vote } from '../types'
-import { criterios } from '../data'
+import { criterios, proyectos } from '../data'
 
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const key = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
@@ -19,9 +19,10 @@ export const newVote = (projectId: string, ratings: Record<string, number>): Vot
 
 export function toCsv(votes: Vote[]): string {
   const esc = (s: string) => `"${s.replace(/"/g, '""')}"`
-  const head = ['id', 'fecha', 'proyecto', ...criterios.map((c) => c.id)]
+  const head = ['id', 'fecha', 'proyecto', 'nombre_proyecto', ...criterios.map((c) => c.id)]
   const rows = votes.map((v) => [
-    v.id, v.createdAt, v.projectId, ...criterios.map((c) => String(v.ratings[c.id] ?? '')),
+    v.id, v.createdAt, v.projectId, proyectos.find((p) => p.id === v.projectId)?.nombre.es ?? '',
+    ...criterios.map((c) => String(v.ratings[c.id] ?? '')),
   ])
   return '﻿' + [head, ...rows].map((r) => r.map(esc).join(',')).join('\r\n')
 }

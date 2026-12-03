@@ -81,6 +81,16 @@ export function Admin() {
   }, [votes])
   const projName = (id: string) => { const p = proyectos.find((x) => x.id === id); return p ? txt(p.nombre, lang) : id }
 
+  // Una tarjeta por proyecto (todos, aunque no tengan votos) + ids sueltos que existan en la base (p. ej. pruebas)
+  const cards = useMemo(() => {
+    const ids = [...proyectos.map((p) => p.id), ...[...counts.keys()].filter((id) => !proyectos.some((p) => p.id === id)).sort()]
+    return ids.map((id) => {
+      const vs = votes.filter((v) => v.projectId === id)
+      const avgs = criterios.map((c) => avgOf(vs, c.id))
+      return { id, n: vs.length, avgs, overall: vs.length ? avgs.reduce((s, a) => s + a, 0) / avgs.length : 0 }
+    })
+  }, [votes, counts])
+
   useEffect(() => { if (!session) go('pin') }, [go])
 
   const refresh = useCallback(async () => {
@@ -133,14 +143,30 @@ export function Admin() {
         </span>
       </div>
 
-      <div className="filters">
-        <button className={filter === 'all' ? 'on' : ''} onClick={() => setFilter('all')}>{t.allProjects} ({votes.length})</button>
-        {[...counts.keys()].sort().map((id) => (
-          <button key={id} className={filter === id ? 'on' : ''} onClick={() => setFilter(id)}>{projName(id)} ({counts.get(id)})</button>
-        ))}
-      </div>
-
       <div className="admin-body scroll">
+        <div className="proj-grid">
+          <button className={`proj-res all ${filter === 'all' ? 'on' : ''}`} onClick={() => setFilter('all')}>
+            <b className="pr-name">{t.allProjects}</b>
+            <span className="pr-n">{votes.length} {t.votes}</span>
+          </button>
+          {cards.map((c) => (
+            <button key={c.id} className={`proj-res ${filter === c.id ? 'on' : ''} ${c.n === 0 ? 'empty' : ''}`} onClick={() => setFilter(c.id)}>
+              <b className="pr-name">{projName(c.id)}</b>
+              <span className="pr-n">{c.n} {t.votes}</span>
+              <span className="pr-avg">{c.n ? c.overall.toFixed(2) : '—'}<small>/5</small></span>
+              {criterios.map((k, i) => (
+                <span className="pr-row" key={k.id}>
+                  <span>{txt(k.nombre, lang)}</span>
+                  <span className="pr-bar"><i style={{ width: `${c.n ? (c.avgs[i] / 5) * 100 : 0}%` }} /></span>
+                  <span>{c.n ? c.avgs[i].toFixed(1) : '—'}</span>
+                </span>
+              ))}
+            </button>
+          ))}
+        </div>
+
+        <h3 className="detail-title">{filter === 'all' ? t.allProjects : projName(filter)}</h3>
+
         <div className="kpis">
           <div className="card kpi"><b>{shown.length}</b><span>{t.votes}</span></div>
           <div className="card kpi"><b>{shown.length ? stats.overall.toFixed(2) : '—'}</b><span>{t.overall}</span></div>

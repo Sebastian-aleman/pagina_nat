@@ -159,9 +159,6 @@ p, li { font-size: 32px; line-height: 1.45; }
 
 /* Votación */
 .vote-actions { display: grid; grid-template-columns: 1fr 2fr; gap: 20px; }
-.filters { display: flex; flex-wrap: wrap; gap: 12px; flex: none; }
-.filters button { min-height: var(--tap); padding: 0 28px; border-radius: 999px; background: var(--surface); border: 2px solid var(--border); font-size: 26px; font-weight: 700; }
-.filters button.on { background: var(--accent); border-color: var(--accent); color: var(--accent-contrast); }
 .criterion { padding: 32px 40px; display: flex; flex-direction: column; gap: 20px; }
 .criterion h3 { font-size: 40px; }
 .stars { display: flex; justify-content: space-between; gap: 12px; }
@@ -255,3 +252,20 @@ th { color: var(--text-muted); font-size: 24px; text-transform: uppercase; lette
 .admin-actions .btn { flex: 1; }
 .landscape .admin-body { display: grid; grid-template-columns: 1fr 1fr; align-content: start; }
 .landscape .kpis { grid-column: 1 / -1; }
+
+/* Panel: resultados por proyecto */
+.proj-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; flex: none; }
+.proj-res { display: flex; flex-direction: column; gap: 6px; text-align: left; padding: 20px 22px; border-radius: var(--radius-sm); background: var(--surface); border: 4px solid transparent; box-shadow: var(--shadow); }
+.proj-res.on { border-color: var(--accent); }
+.proj-res.empty { opacity: .55; }
+.proj-res.all { justify-content: center; background: var(--accent-soft); }
+.pr-name { font-size: 30px; line-height: 1.1; }
+.pr-n { font-size: 22px; color: var(--text-muted); }
+.pr-avg { font-size: 56px; font-weight: 800; letter-spacing: -0.02em; color: var(--accent); line-height: 1; margin: 4px 0; }
+.pr-avg small { font-size: 24px; font-weight: 600; color: var(--text-muted); }
+.pr-row { display: grid; grid-template-columns: 1fr 70px 38px; align-items: center; gap: 8px; font-size: 20px; }
+.pr-bar { height: 10px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.pr-bar i { display: block; height: 100%; background: var(--accent); border-radius: 99px; }
+.detail-title { font-size: 40px; padding-top: 8px; }
+.landscape .proj-grid { grid-template-columns: repeat(4, 1fr); grid-column: 1 / -1; }
+.landscape .detail-title { grid-column: 1 / -1; }
